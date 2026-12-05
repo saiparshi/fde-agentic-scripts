@@ -2,6 +2,8 @@
 # Runs locally in VS Code using environment variables
 
 import os
+from dotenv import load_dotenv
+load_dotenv()
 import numpy as np
 from openai import OpenAI
 from sklearn.metrics.pairwise import cosine_similarity

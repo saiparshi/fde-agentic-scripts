@@ -2,6 +2,8 @@
 # Runs locally in VS Code using environment variables
 
 import os
+from dotenv import load_dotenv
+load_dotenv()
 from openai import OpenAI
 
 def extract_banking_info(user_message, api_key):
